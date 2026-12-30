@@ -1,0 +1,7 @@
+# Versions Dependabot does not track; checked weekly by .github/workflows/version-check.yml.
+checks:
+  - name: grpcurl
+    file: Dockerfile
+    pattern: 'ARG GRPCURL_VERSION=(\S+)'
+    source: github-release
+    repository: fullstorydev/grpcurl
